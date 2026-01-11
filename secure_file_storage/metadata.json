@@ -1,0 +1,14 @@
+[
+    {
+        "original_filename": "test.txt",
+        "encrypted_filename": "test.txt.enc",
+        "hash": "114bd73f50d7fc8a1041aa00dbc4df31d2096ef62cdd0469edb3afa417e83c9d",
+        "timestamp": "2025-12-23 14:11:03.440033"
+    },
+    {
+        "original_filename": "test.txt",
+        "encrypted_filename": "test.txt.enc",
+        "hash": "114bd73f50d7fc8a1041aa00dbc4df31d2096ef62cdd0469edb3afa417e83c9d",
+        "timestamp": "2025-12-23 14:42:27.259157"
+    }
+]
